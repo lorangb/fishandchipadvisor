@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fish & Chip Advisor — The Definitive Guide to Great Fish & Chips</title>
+  <meta name="description" content="The world's most trusted fish and chip rating authority. Bart Lorang and Adrian's independent guide to the best chippies, from St Andrews to Iceland.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230B1D3A'/%3E%3Ctext x='50' y='68' font-size='50' text-anchor='middle' fill='%23D4A030'%3E%F0%9F%90%9F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="8" fill="#D4A030"/>
+        <path d="M12 20 C12 14, 18 10, 24 10 C30 10, 34 14, 34 20 C34 26, 28 30, 22 30 C16 30, 12 26, 12 20Z" fill="#0B1D3A" transform="translate(2,2) scale(0.7)"/>
+        <rect x="16" y="22" width="8" height="4" rx="1.5" fill="#D4A030" transform="rotate(-15, 20, 24)"/>
+        <rect x="22" y="18" width="8" height="4" rx="1.5" fill="#D4A030" transform="rotate(15, 26, 20)"/>
+      </svg>
+      <span class="logo-text">Fish & Chip <span class="logo-accent">Advisor</span></span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay">
+  <a href="index.html">Home</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="about.html">About</a>
+</div>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">St Andrews Beachhead Edition</div>
+      <h1>The World's Best <span class="gold-text">Fish & Chips</span></h1>
+      <p class="hero-sub">Independent, uncompromising reviews. Rated on fish quality, crispiness, fry, sauce, and the full 360 experience.</p>
+      <div class="hero-stats" id="homeStats">
+        <div class="stat"><span class="stat-number">0</span><span class="stat-label">Chippies Rated</span></div>
+        <div class="stat"><span class="stat-number">0</span><span class="stat-label">Regions</span></div>
+        <div class="stat"><span class="stat-number">0</span><span class="stat-label">Countries</span></div>
+      </div>
+      <div class="hero-cta">
+        <a href="reviews.html" class="btn btn-primary">Browse All Reviews</a>
+        <a href="#featured-review" class="btn btn-outline">Latest Review</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section featured-review" id="featured-review">
+    <div class="container">
+      <div class="section-label">Current Champion</div>
+      <h2>Top Rated</h2>
+      <div id="topRatedCard"></div>
+
+      <div class="scale-section">
+        <div class="section-label">How We Rate</div>
+        <h3>The Fry Factor Scale</h3>
+        <div class="scale-grid">
+          <div class="scale-item"><span class="scale-range">0-3</span> Bin Worthy</div>
+          <div class="scale-item"><span class="scale-range">3-5</span> Edible but Forgettable</div>
+          <div class="scale-item"><span class="scale-range">5-6</span> Decent Supper</div>
+          <div class="scale-item"><span class="scale-range">6-7</span> Good Chippy</div>
+          <div class="scale-item highlight"><span class="scale-range">7-8</span> Top Shelf</div>
+          <div class="scale-item highlight"><span class="scale-range">8-9</span> Elite Level</div>
+          <div class="scale-item elite"><span class="scale-range">9-10</span> Transcendent</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark leaderboard-section" id="leaderboard">
+    <div class="container">
+      <div class="section-label gold-label">The Rankings</div>
+      <h2>Leaderboard</h2>
+      <div class="leaderboard" id="homeLeaderboard"></div>
+      <div class="section-cta">
+        <a href="reviews.html" class="btn btn-primary">View Full Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream cta-section" id="cta">
+    <div class="container">
+      <div class="section-label">Got a Tip?</div>
+      <h2>Know a Chippy We Should Review?</h2>
+      <p>We're expanding beyond Fife. Iceland, Yorkshire, the US, wherever the fish is fresh and the batter is crisp. Drop us a line.</p>
+      <a href="mailto:fish@fishandchipadvisor.com" class="btn btn-primary btn-large">fish@fishandchipadvisor.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo">&#127754; Fish & Chip Advisor</span>
+      <p class="footer-tagline">The world's most trusted fish and chip rating authority.</p>
+    </div>
+    <div class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; <span id="footerYear"></span> Fish & Chip Advisor. Est. St Andrews, Fife.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data/fish.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
