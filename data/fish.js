@@ -12,6 +12,9 @@ const SHOPS = [
     crispiness: 9.2,
     fry_quality: 8.8,
     tartar_sauce: 9.0,
+    malt_vinegar: 9.0,
+    ambiance_vibe: "Surf-shack chic meets serious chippy. Surfboards on the wall, a buzzy student crowd, staff who actually seem to love their job. The vibe is warm, casual, and proudly Scottish without trying hard. Dogs welcome, laughter constant, the fryer humming in the background.",
+    staff_hotness: 7.0,
     experience_360: 8.5,
     overall: 8.9,
     price_range: "\u00a3\u00a3\u00a3",
@@ -36,6 +39,9 @@ const SHOPS = [
     crispiness: 7.8,
     fry_quality: 8.0,
     tartar_sauce: 8.0,
+    malt_vinegar: 7.0,
+    ambiance_vibe: "Polished but not pretentious. White tablecloths, a fresh fish counter at the entrance, professional staff in crisp aprons. The crowd leans older and more refined \u2014 couples, small groups, tourists who booked ahead. Quiet hum, clinking glasses, the smell of the sea and lemon.",
+    staff_hotness: 8.0,
     experience_360: 8.2,
     overall: 8.1,
     price_range: "\u00a3\u00a3\u00a3",
@@ -60,6 +66,9 @@ const SHOPS = [
     crispiness: 8.0,
     fry_quality: 7.8,
     tartar_sauce: 7.5,
+    malt_vinegar: 8.0,
+    ambiance_vibe: "Historic coaching inn oozing golf history. Dark wood panelling, club ties on the ceiling, roaring fire in winter. Staff are polished and charming \u2014 career hospitality people who know how to work a room. The patio overlooking the Old Course's 18th fairway is one of the great drinking spots in world golf. Sun-drenched, laughter-heavy, the clink of wine glasses mixing with the thwack of drivers.",
+    staff_hotness: 8.0,
     experience_360: 9.5,
     overall: 8.2,
     price_range: "\u00a3\u00a3\u00a3\u00a3",
@@ -84,6 +93,9 @@ const SHOPS = [
     crispiness: 7.5,
     fry_quality: 7.3,
     tartar_sauce: 7.0,
+    malt_vinegar: 7.0,
+    ambiance_vibe: "The embassy for travelling golfers. Chaos in the best way: every surface covered in club ties, a thousand stories being told over pints, staff who can banter with anyone. The crowd is 90% golfers, 10% locals who love the energy. Loud, warm, beer-soaked, and utterly essential. This is where rounds are relived and friendships are sealed.",
+    staff_hotness: 7.0,
     experience_360: 9.0,
     overall: 7.7,
     price_range: "\u00a3\u00a3\u00a3",
@@ -102,11 +114,15 @@ const SHOPS = [
     region: "Fife",
     country: "Scotland",
     type: "Takeaway",
+    web: "",
     review_date: "July 2026",
     fish_quality: 6.5,
     crispiness: 7.0,
     fry_quality: 7.5,
     tartar_sauce: 6.0,
+    malt_vinegar: 6.0,
+    ambiance_vibe: "Pure functional takeaway. Linoleum floor, steam rising from the fryer, the smell of salt and vinegar hitting you at the door. Staff are efficient and no-nonsense \u2014 this is not a chatty joint. The queue is a mix of students with change and locals who know the drill. Eat out of the paper on a bench. It's not pretty, but it's real.",
+    staff_hotness: 5.0,
     experience_360: 6.5,
     overall: 6.7,
     price_range: "\u00a3\u00a3",
@@ -131,6 +147,9 @@ const SHOPS = [
     crispiness: 9.3,
     fry_quality: 9.0,
     tartar_sauce: 8.5,
+    malt_vinegar: 8.0,
+    ambiance_vibe: "Harbour-side chippy perfection. The queue snakes out the door on summer weekends, a mix of locals, day-trippers, and pilgrims who've driven from Glasgow. Staff work at breakneck speed with a cheerfulness that defies the chaos. The smell of batter and salt air blends with seagull cries and the clanking of boat rigging. Eat on the harbour wall at sunset and watch the Firth of Forth turn gold. This is Scotland's fish and chip cathedral.",
+    staff_hotness: 7.0,
     experience_360: 9.2,
     overall: 9.1,
     price_range: "\u00a3\u00a3\u00a3",
@@ -143,6 +162,6 @@ const SHOPS = [
     atmosphere: "Busy, efficient, happy chaos. Sit outside on the harbour if the weather plays ball."
   }
 ];
-const TOP_SHOPS = [...SHOPS].sort(function(a, b) { return b.overall - a.overall; });
+  const TOP_SHOPS = [...SHOPS].sort(function(a, b) { return b.overall - a.overall; });
 const REGIONS = [...new Set(SHOPS.map(function(s) { return s.region; }))].sort();
 const COUNTRIES = [...new Set(SHOPS.map(function(s) { return s.country; }))].sort();

@@ -92,6 +92,7 @@ function renderFullCard(shop) {
     + catBar('Crispiness', shop.crispiness, '')
     + catBar('Fry Quality', shop.fry_quality, 'fry')
     + catBar('Tartar Sauce', shop.tartar_sauce, 'sauce')
+    + catBar('Malt Vinegar', shop.malt_vinegar || 0, 'vinegar')
     + catBar('360 Experience', shop.experience_360, 'exp')
     + catBar('Overall', shop.overall, 'overall')
     + '</div>'
@@ -99,11 +100,16 @@ function renderFullCard(shop) {
     + '<blockquote>' + shop.verdict_short + '</blockquote>'
     + '<p>' + shop.verdict + '</p>'
     + '</div>'
+    + '<div class="featured-ambiance">'
+    + '<h4>The Ambiance</h4>'
+    + '<p>' + (shop.ambiance_vibe || 'No ambiance data yet.') + '</p>'
+    + '<div class="ambiance-extra"><strong>Staff hotness rating:</strong> ' + (shop.staff_hotness || '?') + '/10 &middot; <strong>Best for:</strong> ' + (shop.best_for || 'N/A') + '</div>'
+    + '</div>'
     + '<div class="featured-meta">'
     + '<span><strong>Price:</strong> ' + (shop.price_range || 'N/A') + '</span>'
     + '<span><strong>Type:</strong> ' + (shop.type || 'N/A') + '</span>'
-    + '<span><strong>Best for:</strong> ' + (shop.best_for || 'N/A') + '</span>'
     + '<span><strong>Pro tip:</strong> ' + (shop.pro_tip || 'N/A') + '</span>'
+    + (shop.web ? '<span class="meta-link"><a href="' + shop.web + '" target="_blank" rel="noopener" class="btn btn-primary btn-small">&#8599; Visit Website</a></span>' : '')
     + '<span>' + (shop.tags || []).map(function(t) { return '<span class="tag">#' + t + '</span>'; }).join(' ') + '</span>'
     + '</div>'
     + '</div>';
@@ -116,9 +122,11 @@ function renderGridCard(shop) {
     + '<div class="gc-score">' + shop.overall.toFixed(1) + '<small>/10</small></div>'
     + '</div>'
     + '<div class="gc-verdict">' + shop.verdict_short + '</div>'
+    + '<div class="gc-quickstats"><span>Malt vinegar: ' + (shop.malt_vinegar || '?') + '/10</span><span>Staff: ' + (shop.staff_hotness || '?') + '/10</span></div>'
     + '<div class="gc-tags">'
     + (shop.tags || []).map(function(t) { return '<span class="gc-tag">#' + t + '</span>'; }).join(' ')
     + '</div>'
+    + (shop.web ? '<a href="' + shop.web + '" target="_blank" rel="noopener" class="gc-link">&#8599; Visit Website</a>' : '')
     + '<a href="#shop-' + shop.id + '" class="gc-link shop-expand-link" data-id="' + shop.id + '">Read full review &rarr;</a>'
     + '</div>';
 }
